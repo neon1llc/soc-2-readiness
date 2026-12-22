@@ -1,13 +1,13 @@
 # Attributions
 
-SOC 2 Readiness is written in our own words. These are the sources it leans on, and how.
+SOC 2 Readiness is written in neon1's own words. These are the sources it leans on, and how.
 
 ## Referenced (linked and mapped, not copied)
 
 | Source | Why only referenced |
 |---|---|
-| AICPA Trust Services Criteria (SOC 2) | Copyrighted by the AICPA. We describe the criteria in our own words and cite their IDs. |
-| ISO/IEC 27001:2022 and 27002:2022 | Paid standards. We cite clause and Annex A control numbers and describe them in our own words. |
+| AICPA Trust Services Criteria (SOC 2) | Copyrighted by the AICPA. We describe the criteria in neon1's own words and cite their IDs. |
+| ISO/IEC 27001:2022 and 27002:2022 | Paid standards. We cite clause and Annex A control numbers and describe them in neon1's own words. |
 | [CIS Critical Security Controls](https://www.cisecurity.org/controls) | CC BY-NC-ND. Not copied. |
 
 ## Adapted under compatible licenses

@@ -7,7 +7,7 @@ description: "44 starter controls for a small or growing company, each with an o
 
 Each row is one thing your company does, written so an auditor can test it. Start here, then cut, merge, and reword until every line is true for you. A control you can't keep doing is worse than none, because the auditor will find the gap.
 
-The SOC 2 column cites Trust Services Criteria IDs and the ISO 27001 column cites 2022 Annex A controls and clauses, both in our own words. See [how to read the map](index.md).
+The SOC 2 column cites Trust Services Criteria IDs and the ISO 27001 column cites 2022 Annex A controls and clauses, both in neon1's own words. See [how to read the map](index.md).
 
 ## Governance
 
