@@ -36,7 +36,8 @@ const CRITERIA = [
 ];
 
 const controls = parse(readFileSync(CSV, "utf8"));
-const cell = (s) => s.replace(/\|/g, "\\|");
+// Escapes pipes for a table cell, and backslashes so one before a pipe can't undo it
+const cell = (s) => s.replace(/[\\|]/g, "\\$&");
 
 // Page header
 let md = `---
