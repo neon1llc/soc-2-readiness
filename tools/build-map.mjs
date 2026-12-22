@@ -1,6 +1,10 @@
-// build-map.mjs: turns controls/controls.csv into controls/controls-map.md, the readable map, with a
-// coverage table that shows which SOC 2 common criteria each control answers. Run with --check to fail
-// when the Markdown is out of date with the CSV (the check workflow does this).
+// tools/build-map.mjs - Build the readable control map from controls/controls.csv.
+// Usage: node tools/build-map.mjs [--check]
+//
+// Writes controls/controls-map.md with a coverage table that shows which SOC 2 common criteria each
+// control answers. --check fails when the Markdown is out of date with the CSV (the check workflow
+// uses it).
+
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 
