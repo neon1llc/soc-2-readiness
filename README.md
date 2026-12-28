@@ -4,8 +4,6 @@
 
 From [neon1](https://neon1.tech).
 
-**Status:** stable. Accuracy and source updates only, no new modules for now.
-
 ---
 
 ## Who it's for
@@ -40,9 +38,9 @@ New to SOC 2? Start with the [SOC 2 track in Ready, Secure, Go](https://github.c
 
 The controls map carries ISO 27001:2022 references beside the SOC 2 criteria, so the same controls can grow into an ISO 27001 program. [Module 8](course/08-the-audit.md#after-the-report) covers what ISO adds.
 
-## What this isn't
+## Scope and sources
 
-This is readiness training, not audit or legal advice. It can't promise an audit result or that an auditor will accept your evidence. A compliance platform, a consultant, or your auditor's readiness assessment may suit you better if you lack time or experience, and [module 1](course/01-decide-why.md#doing-it-with-help) says when. Only a licensed CPA firm can issue a SOC 2 report, and the opinion in it is the auditor's. SOC 2 and the Trust Services Criteria are from the AICPA, and ISO/IEC 27001 is published by ISO and IEC. Both are described here in our own words and cited by ID only. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+This is readiness training, not audit or legal advice. Only a licensed CPA firm can issue a SOC 2 report, and the opinion in it is the auditor's. [Module 1](course/01-decide-why.md#doing-it-with-help) covers when to get help. SOC 2 and the Trust Services Criteria are from the AICPA, and ISO/IEC 27001 is published by ISO and IEC. Both are described here in our own words and cited by ID only. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
 
 ## Checking a change
 
