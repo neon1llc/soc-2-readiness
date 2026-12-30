@@ -55,8 +55,8 @@ node tools/build-map.mjs    # rebuild controls-map.md after editing controls.csv
 |---|---|---|
 | Written material (everything except `tools/` and `.github/`) | [CC BY-SA 4.0](LICENSE) | Share, teach from, and adapt it, even commercially. Credit it as *"Based on SOC 2 Readiness by neon1 (neon1.tech), CC BY-SA 4.0"* and share changes under the same license. |
 | Code (`tools/`, `.github/`) | [MIT](LICENSE-CODE) | Use it for anything, keeping the copyright notice. |
-| The SOC 2 Readiness and neon1 names and the neon1 logo | Reserved | Not covered by either license. See [TRADEMARK.md](TRADEMARK.md). |
+| The SOC 2 Readiness and neon1 names and the neon1 logo | Reserved | Not covered by either license. See [TRADEMARK.md](https://github.com/neon1llc/.github/blob/main/TRADEMARK.md). |
 
 SOC 2 Readiness is © 2026 neon1 LLC. Keep the [NOTICE](NOTICE) file in copies and adaptations.
 
-Found something wrong or outdated? See [SECURITY.md](SECURITY.md). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
+Found something wrong or outdated? See [SECURITY.md](https://github.com/neon1llc/.github/blob/main/SECURITY.md). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
